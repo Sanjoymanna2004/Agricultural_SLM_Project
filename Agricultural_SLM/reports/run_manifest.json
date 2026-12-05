@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T14:39:40.670766",
+  "base_dir": "/content/drive/MyDrive/Colab Notebooks/Agricultural_SLM",
+  "cuda_available": true,
+  "steps_completed": [
+    "cell_1_setup",
+    "cell_2_load_csv",
+    "cell_3_clean_data",
+    "cell_4_splits_and_jsonl",
+    "cell_6_train_and_save_model",
+    "cell_7_kb_faiss"
+  ]
+}

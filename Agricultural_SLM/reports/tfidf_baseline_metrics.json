@@ -1,0 +1,5 @@
+{
+  "eval_setup": "Trained on train_class.csv (query_category), evaluated on agricultural_test_100.csv",
+  "baseline_accuracy": 0.0,
+  "baseline_macro_f1": 0.0
+}

@@ -1,0 +1,33 @@
+﻿id,question,true_crop,true_category,script,language,pred_crop,pred_crop_llm,pred_cat_rules_raw,pred_cat_rules,pred_cat_llm,pred_cat_hybrid
+1,"धान के पत्तों पर भूरे रंग के धब्बे पड़ रहे हैं, क्या उपचार करें?",rice,disease_management,Native,Hindi,rice,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+2,"Dhaan ke patto par brown spot rog lag gaya hai, konsi dawa dale?",rice,disease_management,Roman,Hindi,rice,others,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+4,धान में तना छेदक कीट नियंत्रण के लिए कौन सी दवा प्रयोग करें?,rice,pest_management,Native,Hindi,rice,others,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+5,ડાંગરમાં બ્રાઉન સ્પોટ રોગના નિયંત્રણ માટે શું કરવું?,rice,disease_management,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+9,ধানের পাতা মোড়ানো পোকা দমনে কী ওষুধ দেব?,rice,pest_management,Native,Bengali,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+10,Dhaner khol pocha rog hole ki korbo?,rice,disease_management,Roman,Bengali,unknown,others,disease_management,disease_management,general_cultivation,disease_management
+13,खरीफ मौसम के लिए धान की उन्नत किस्में कौन सी हैं?,rice,seed_variety,Native,Hindi,rice,others,weather_advisory,weather_advisory,general_cultivation,weather_advisory
+14,Dhan ki buwai ka sahi samay aur beej dar kya hai?,rice,general_cultivation,Roman,Hindi,rice,others,seed_variety,seed_variety,general_cultivation,seed_variety
+15,धान के खेत में पानी कब और कितना भरना चाहिए?,rice,irrigation,Native,Hindi,rice,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+22,Gehun me dimak (termite) lagne par kya upay kare?,wheat,pest_management,Roman,Hindi,wheat,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+25,ઘઉંમાં પહેલું પિયત વાવણી પછી કેટલા દિવસે આપવું?,wheat,irrigation,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+26,Ghau ma nindaman niyantran mate kai dava vaparvi?,wheat,weed_management,Roman,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+37,"Kapas me pink bollworm keet lag gaya hai, konsi dawa dale?",cotton,pest_management,Roman,Hindi,cotton,pigeon pea (red gram/arhar/tur),chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+40,કપાસમાં સફેદ માખીના નિયંત્રણ માટે શું છાંટવું?,cotton,pest_management,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+47,Bt cotton ki unnat kisme aur buwai ka samay bataye.,cotton,seed_variety,Roman,Hindi,cotton,cotton (kapas),general_cultivation,general_cultivation,general_cultivation,general_cultivation
+51,"Kapas me magnesium ki kami se patte laal ho rahe hai, upay bataye.",cotton,nutrient_management,Roman,Hindi,cotton,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+53,टमाटर में अगेती झुलसा (early blight) रोग की दवा बताएं।,tomato,disease_management,Native,Hindi,tomato,others,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+54,"Tamatar ke patte mud rahe hai (leaf curl virus), kya upchar kare?",tomato,disease_management,Roman,Hindi,tomato,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+56,Tomato me fruit borer keet ke liye konsi dawa chhidke?,tomato,pest_management,Roman,Hindi,tomato,tomato,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+59,ટમેટામાં પાન કોકડવાના રોગ માટે શું ઉપાય કરવો?,tomato,disease_management,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+60,Tameta ma kharpatwar niyantran kevi rite karvu?,tomato,weed_management,Roman,Gujarati,unknown,others,weed_management,weed_management,general_cultivation,weed_management
+65,पाला पड़ने से टमाटर की फसल को कैसे बचाएं?,tomato,weather_advisory,Native,Hindi,tomato,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+68,Tamatar me whitefly niyantran ke upay bataye.,tomato,pest_management,Roman,Hindi,tomato,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+70,"Moongfali me tikka rog lag gaya hai, konsi dawa dale?",groundnut,disease_management,Roman,Hindi,groundnut,others,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+72,Mungfali me white grub keet niyantran ki dawa bataye.,groundnut,pest_management,Roman,Hindi,groundnut,others,chemical_recommendation,chemical_recommendation,general_cultivation,chemical_recommendation
+74,Bhuimug perni sathi konte biyan changle aahe?,groundnut,seed_variety,Roman,Marathi,groundnut,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+75,મગફળીમાં મુંડા (white grub) ના નિયંત્રણ માટે શું કરવું?,groundnut,pest_management,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+76,Magfali ma gypsum khatar ketlu ane kyare aapvu?,groundnut,nutrient_management,Roman,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+91,મકાઈમાં લશ્કરી ઈયળ (fall armyworm) ના નિયંત્રણ માટે કઈ દવા છાંટવી?,maize,pest_management,Native,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+92,Makai ma nindaman niyantran mate kai dava vaparvi?,maize,weed_management,Roman,Gujarati,unknown,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation
+94,Makka me kharpatwar niyantran ke liye atrazine ki matra bataye.,maize,chemical_recommendation,Roman,Hindi,maize,others,weed_management,weed_management,general_cultivation,weed_management
+96,Kharif makka ki hybrid varieties konsi hain?,maize,seed_variety,Roman,Hindi,maize,others,unknown_rule_miss,general_cultivation,general_cultivation,general_cultivation

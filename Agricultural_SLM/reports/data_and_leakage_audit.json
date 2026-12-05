@@ -1,0 +1,8 @@
+{
+  "train_rows": 40835,
+  "val_rows": 4399,
+  "test_rows": 3396,
+  "q_overlap_train_val": 0,
+  "q_overlap_train_test": 0,
+  "q_overlap_val_test": 0
+}

@@ -1,0 +1,5 @@
+﻿rank,system,category_accuracy,category_macro_f1,crop_accuracy
+1,Proposed Qwen + Hybrid Classifier,0.7,0.7364,0.88
+2,Out-of-Model Rules-Only Classifier,0.7,0.7364,0.88
+3,Pure LoRA LLM-Only Classifier,0.07,0.0131,0.02
+4,TF-IDF Char (2-5) + Logistic Regression Baseline,0.0,0.0,

@@ -1,0 +1,101 @@
+﻿id,question,true_crop,true_category,script,language
+1,"धान के पत्तों पर भूरे रंग के धब्बे पड़ रहे हैं, क्या उपचार करें?",rice,disease_management,Native,Hindi
+2,"Dhaan ke patto par brown spot rog lag gaya hai, konsi dawa dale?",rice,disease_management,Roman,Hindi
+3,"Dhan me patta lapet keet (leaf folder) ka prakop hai, upay bataye.",rice,pest_management,Roman,Hindi
+4,धान में तना छेदक कीट नियंत्रण के लिए कौन सी दवा प्रयोग करें?,rice,pest_management,Native,Hindi
+5,ડાંગરમાં બ્રાઉન સ્પોટ રોગના નિયંત્રણ માટે શું કરવું?,rice,disease_management,Native,Gujarati
+6,Dangar ma khokhda keet mate kai dava chhantvi?,rice,pest_management,Roman,Gujarati
+7,"भात पिकावर करपा रोगाचा प्रादुर्भाव झाला आहे, उपाय सांगा.",rice,disease_management,Native,Marathi
+8,Bhat pikavar khodkida (stem borer) niyantran kase karave?,rice,pest_management,Roman,Marathi
+9,ধানের পাতা মোড়ানো পোকা দমনে কী ওষুধ দেব?,rice,pest_management,Native,Bengali
+10,Dhaner khol pocha rog hole ki korbo?,rice,disease_management,Roman,Bengali
+11,धान की रोपाई के बाद यूरिया खाद कितनी मात्रा में डालें?,rice,nutrient_management,Native,Hindi
+12,Dhaan me kharpatwar niyantran ke liye konsi weedicide use kare?,rice,weed_management,Roman,Hindi
+13,खरीफ मौसम के लिए धान की उन्नत किस्में कौन सी हैं?,rice,seed_variety,Native,Hindi
+14,Dhan ki buwai ka sahi samay aur beej dar kya hai?,rice,general_cultivation,Roman,Hindi
+15,धान के खेत में पानी कब और कितना भरना चाहिए?,rice,irrigation,Native,Hindi
+16,"Barish zyada hone se dhan ki fasal me paani bhar gaya hai, kya kare?",rice,weather_advisory,Roman,Hindi
+17,धान फसल बीमा योजना का लाभ कैसे मिलेगा?,rice,scheme_information,Native,Hindi
+18,Dhaan me blst rog ke liye fungicide ki matra bataye.,rice,chemical_recommendation,Roman,Hindi
+19,गेहूँ में पीला रतुआ रोग की पहचान और रोकथाम कैसे करें?,wheat,disease_management,Native,Hindi
+20,"Gehu me pila ratua (yellow rust) rog dikh raha hai, upchar bataye.",wheat,disease_management,Roman,Hindi
+21,"गेहूं की फसल में माहू (चेपा) कीट लग गया है, क्या छिड़काव करें?",wheat,pest_management,Native,Hindi
+22,Gehun me dimak (termite) lagne par kya upay kare?,wheat,pest_management,Roman,Hindi
+23,गहू पिकासाठी खत व्यवस्थापन कसे करावे?,wheat,nutrient_management,Native,Marathi
+24,Gahu perni sathi uttam jati kontya aahet?,wheat,seed_variety,Roman,Marathi
+25,ઘઉંમાં પહેલું પિયત વાવણી પછી કેટલા દિવસે આપવું?,wheat,irrigation,Native,Gujarati
+26,Ghau ma nindaman niyantran mate kai dava vaparvi?,wheat,weed_management,Roman,Gujarati
+27,गेहूँ में पहली सिंचाई किस अवस्था पर करनी चाहिए?,wheat,irrigation,Native,Hindi
+28,Gehu me sakri patti wale kharpatwar ki dawa bataye.,wheat,weed_management,Roman,Hindi
+29,गेहूं में जिंक और यूरिया का छिड़काव कब करें?,wheat,nutrient_management,Native,Hindi
+30,Gehu ki buwai me do line ke beech kitni duri rakhe?,wheat,general_cultivation,Roman,Hindi
+31,पछेती बुवाई के लिए गेहूं की कौन सी वैरायटी अच्छी है?,wheat,seed_variety,Native,Hindi
+32,Gehun ki fasal me carbendazim ki kitni matra chhidke?,wheat,chemical_recommendation,Roman,Hindi
+33,"बेमौसम बारिश से गेहूँ की फसल गिर गई है, क्या करें?",wheat,weather_advisory,Native,Hindi
+34,PM Kisan samman nidhi yojana me gehu bechne ke liye panjikaran kaise kare?,wheat,scheme_information,Roman,Hindi
+35,गेहूं में करनाल बंट रोग से बचाव के उपाय बताएं।,wheat,disease_management,Native,Hindi
+36,कपास में गुलाबी सुंडी (pink bollworm) के नियंत्रण का उपाय बताएं।,cotton,pest_management,Native,Hindi
+37,"Kapas me pink bollworm keet lag gaya hai, konsi dawa dale?",cotton,pest_management,Roman,Hindi
+38,"कापूस पिकावर लाल्या रोग पडला आहे, उपाय सांगा.",cotton,disease_management,Native,Marathi
+39,Kapus pikavar bond ali (bollworm) niyantran sathi aushadh sanga.,cotton,pest_management,Roman,Marathi
+40,કપાસમાં સફેદ માખીના નિયંત્રણ માટે શું છાંટવું?,cotton,pest_management,Native,Gujarati
+41,Kapas ma sukara rog (wilt) mate kai dava vaparvi?,cotton,disease_management,Roman,Gujarati
+42,"कपास के पत्ते मुड़ रहे हैं (leaf curl), क्या करें?",cotton,disease_management,Native,Hindi
+43,Kapaas me whitefly aur thrips ke liye insecticide dose bataye.,cotton,chemical_recommendation,Roman,Hindi
+44,कपास की फसल में पोटाश और नाइट्रोजन खाद कब दें?,cotton,nutrient_management,Native,Hindi
+45,Kapas me kharpatwar hatane ke liye kya kare?,cotton,weed_management,Roman,Hindi
+46,कपास की सिंचाई कब करनी चाहिए जब फूल आ रहे हों?,cotton,irrigation,Native,Hindi
+47,Bt cotton ki unnat kisme aur buwai ka samay bataye.,cotton,seed_variety,Roman,Hindi
+48,कपास की खेती में पौधे से पौधे की दूरी कितनी रखें?,cotton,general_cultivation,Native,Hindi
+49,Kapas ki fasal bima yojana ka claim kaise milega?,cotton,scheme_information,Roman,Hindi
+50,"लगातार बारिश से कपास के टिंडे सड़ रहे हैं, सलाह दें।",cotton,weather_advisory,Native,Hindi
+51,"Kapas me magnesium ki kami se patte laal ho rahe hai, upay bataye.",cotton,nutrient_management,Roman,Hindi
+52,कापूस लागवड करताना कोणते खत टाकावे?,cotton,nutrient_management,Native,Marathi
+53,टमाटर में अगेती झुलसा (early blight) रोग की दवा बताएं।,tomato,disease_management,Native,Hindi
+54,"Tamatar ke patte mud rahe hai (leaf curl virus), kya upchar kare?",tomato,disease_management,Roman,Hindi
+55,टमाटर के फल में छेद करने वाली सुंडी (fruit borer) का नियंत्रण कैसे करें?,tomato,pest_management,Native,Hindi
+56,Tomato me fruit borer keet ke liye konsi dawa chhidke?,tomato,pest_management,Roman,Hindi
+57,"टोमॅटो पिकावर करपा रोग आला आहे, कोणती फवारणी करावी?",tomato,disease_management,Native,Marathi
+58,Tomato lagvad kashi karavi ani antar kiti thevave?,tomato,general_cultivation,Roman,Marathi
+59,ટમેટામાં પાન કોકડવાના રોગ માટે શું ઉપાય કરવો?,tomato,disease_management,Native,Gujarati
+60,Tameta ma kharpatwar niyantran kevi rite karvu?,tomato,weed_management,Roman,Gujarati
+61,टमाटर में फूल झड़ने से रोकने के लिए कौन सा खाद या स्प्रे दें?,tomato,nutrient_management,Native,Hindi
+62,Tamatar ki hybrid variety konsi acchi hoti hai?,tomato,seed_variety,Roman,Hindi
+63,टमाटर की फसल में सिंचाई कितने दिन के अंतराल पर करें?,tomato,irrigation,Native,Hindi
+64,Tamatar me mancozeb fungicide ki matra kitni honi chahiye?,tomato,chemical_recommendation,Roman,Hindi
+65,पाला पड़ने से टमाटर की फसल को कैसे बचाएं?,tomato,weather_advisory,Native,Hindi
+66,Polyhouse me tamatar ki kheti ke liye subsidy yojana kya hai?,tomato,scheme_information,Roman,Hindi
+67,टमाटर की नर्सरी तैयार करने की विधि बताएं।,tomato,general_cultivation,Native,Hindi
+68,Tamatar me whitefly niyantran ke upay bataye.,tomato,pest_management,Roman,Hindi
+69,मूंगफली में टिक्का रोग (leaf spot) के नियंत्रण के लिए क्या करें?,groundnut,disease_management,Native,Hindi
+70,"Moongfali me tikka rog lag gaya hai, konsi dawa dale?",groundnut,disease_management,Roman,Hindi
+71,मूंगफली में सफेद लट (white grub) कीट से बचाव कैसे करें?,groundnut,pest_management,Native,Hindi
+72,Mungfali me white grub keet niyantran ki dawa bataye.,groundnut,pest_management,Roman,Hindi
+73,"भुईमूग पिकावर तांबेरा (rust) रोग पडला आहे, उपाय सांगा.",groundnut,disease_management,Native,Marathi
+74,Bhuimug perni sathi konte biyan changle aahe?,groundnut,seed_variety,Roman,Marathi
+75,મગફળીમાં મુંડા (white grub) ના નિયંત્રણ માટે શું કરવું?,groundnut,pest_management,Native,Gujarati
+76,Magfali ma gypsum khatar ketlu ane kyare aapvu?,groundnut,nutrient_management,Roman,Gujarati
+77,मूंगफली में जिप्सम खाद डालने का सही समय और मात्रा क्या है?,groundnut,nutrient_management,Native,Hindi
+78,Moongfali me kharpatwar (weed) niyantran ke liye kya use kare?,groundnut,weed_management,Roman,Hindi
+79,मूंगफली की फसल में फली बनते समय सिंचाई कब करें?,groundnut,irrigation,Native,Hindi
+80,Mungfali ki buwai aur katai ka sahi samay kya hai?,groundnut,general_cultivation,Roman,Hindi
+81,मूंगफली की अधिक उपज देने वाली किस्में कौन सी हैं?,groundnut,seed_variety,Native,Hindi
+82,Moongfali me chlorpyrifos ki dose kitni dalni chahiye?,groundnut,chemical_recommendation,Roman,Hindi
+83,कटाई के समय बारिश होने पर मूंगफली की फसल को कैसे बचाएं?,groundnut,weather_advisory,Native,Hindi
+84,Mungfali ke beej par anudan yojana ki jankari de.,groundnut,scheme_information,Roman,Hindi
+85,मक्का में फॉल आर्मीवर्म (fall armyworm) कीट का नियंत्रण कैसे करें?,maize,pest_management,Native,Hindi
+86,"Makka me fall armyworm sundi lag gayi hai, upay bataye.",maize,pest_management,Roman,Hindi
+87,मक्का के पत्तों पर झुलसा (turcicum leaf blight) रोग के लक्षण और उपचार बताएं।,maize,disease_management,Native,Hindi
+88,Maize me stem borer keet ke liye konsi insecticide dale?,maize,pest_management,Roman,Hindi
+89,"मका पिकावर लष्करी अळीचा प्रादुर्भाव झाला आहे, उपाय सांगा.",maize,pest_management,Native,Marathi
+90,Maka lagvad ani khat vyavasthapan kase karave?,maize,nutrient_management,Roman,Marathi
+91,મકાઈમાં લશ્કરી ઈયળ (fall armyworm) ના નિયંત્રણ માટે કઈ દવા છાંટવી?,maize,pest_management,Native,Gujarati
+92,Makai ma nindaman niyantran mate kai dava vaparvi?,maize,weed_management,Roman,Gujarati
+93,मक्का की फसल में यूरिया और पोटाश खाद कब डालें?,maize,nutrient_management,Native,Hindi
+94,Makka me kharpatwar niyantran ke liye atrazine ki matra bataye.,maize,chemical_recommendation,Roman,Hindi
+95,मक्का में सिंचाई की क्रांतिक अवस्थाएं कौन सी हैं?,maize,irrigation,Native,Hindi
+96,Kharif makka ki hybrid varieties konsi hain?,maize,seed_variety,Roman,Hindi
+97,मक्का की बुवाई में बीज की गहराई और दूरी कितनी रखें?,maize,general_cultivation,Native,Hindi
+98,Tez hawa aur barish se makka ki fasal girne par kya kare?,maize,weather_advisory,Roman,Hindi
+99,मक्का फसल पर सरकारी बीमा और अनुदान योजना क्या है?,maize,scheme_information,Native,Hindi
+100,Makka me patta jhulsa rog ke upchar ki jankari de.,maize,disease_management,Roman,Hindi

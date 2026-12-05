@@ -1,0 +1,14 @@
+{
+  "rag_latency_sec": 8.487,
+  "word_count": 52,
+  "gpu_peak_gb": 1.43,
+  "sample_rag": {
+    "answer": "To manage brown spot disease in rice, you can apply fungicides such as Trichoxystilin 75 WP @ 0.6 g/ kg seed, Captan 50 WP @ 3.0 g/ kg seed, or Mancozeb 75 WP @ 3.0 g/ kg seed. Additionally, ensure proper soil moisture, avoid over-fertilization, and maintain good air circulation around plants.",
+    "sources": [
+      "ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf (Page 107) | Sim: 0.662",
+      "ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf (Page 109) | Sim: 0.618",
+      "ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf (Page 109) | Sim: 0.616"
+    ],
+    "abstained": false
+  }
+}

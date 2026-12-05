@@ -1,0 +1,10 @@
+{
+  "out_of_model_crop_map_accuracy": 0.88,
+  "llm_only_crop_accuracy": 0.02,
+  "out_of_model_rules_only_accuracy": 0.7,
+  "out_of_model_rules_only_macro_f1": 0.7364,
+  "llm_only_category_accuracy": 0.07,
+  "llm_only_category_macro_f1": 0.0131,
+  "hybrid_category_accuracy": 0.7,
+  "hybrid_category_macro_f1": 0.7364
+}

@@ -1,0 +1,94 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct + Hybrid Classifier",
+  "test_samples": 100,
+  "crop_accuracy": 0.88,
+  "category_accuracy": 0.7,
+  "category_macro_f1": 0.7364,
+  "script_metrics": {
+    "Native": {
+      "n": 51,
+      "crop_accuracy": 0.8627,
+      "category_macro_f1": 0.698
+    },
+    "Roman": {
+      "n": 49,
+      "crop_accuracy": 0.898,
+      "category_macro_f1": 0.6867
+    }
+  },
+  "classification_report": {
+    "chemical_recommendation": {
+      "precision": 0.4166666666666667,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.5555555555555556,
+      "support": 6.0
+    },
+    "disease_management": {
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1-score": 0.7878787878787878,
+      "support": 20.0
+    },
+    "general_cultivation": {
+      "precision": 0.23076923076923078,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.36363636363636365,
+      "support": 7.0
+    },
+    "irrigation": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8333333333333334,
+      "support": 7.0
+    },
+    "nutrient_management": {
+      "precision": 1.0,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.9,
+      "support": 11.0
+    },
+    "pest_management": {
+      "precision": 1.0,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.7058823529411765,
+      "support": 22.0
+    },
+    "scheme_information": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "seed_variety": {
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1-score": 0.6153846153846154,
+      "support": 8.0
+    },
+    "weather_advisory": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "weed_management": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.7692307692307693,
+      "support": 7.0
+    },
+    "accuracy": 0.7,
+    "macro avg": {
+      "precision": 0.8114102564102564,
+      "recall": 0.7466017316017316,
+      "f1-score": 0.7364235111293935,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.8734871794871795,
+      "recall": 0.7,
+      "f1-score": 0.7420680104209516,
+      "support": 100.0
+    }
+  }
+}
