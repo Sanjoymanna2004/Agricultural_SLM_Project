@@ -157,6 +157,4 @@ For any additional manual labelling or correction, use the following review guid
 - The recorded split audit checks exact normalised-question grouping, not semantic near-duplicates or external pretraining contamination.
 - The advisory PDF chunks are not all documented as human-reviewed; only the specified ICAR rice-disease pages are explicitly marked approved in the notebook.
 
-## 10. Source and Implementation Note
 
-Prepared from the supplied project notebook (`Demo.ipynb - Colab.pdf`) and the supplied advisory knowledge-base archive. The notes describe the implementation visible in those materials. Where a manual annotation procedure or source licence was not documented, no such procedure or licence is assumed.
